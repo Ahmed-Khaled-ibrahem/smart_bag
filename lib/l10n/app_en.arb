@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "appTitle": "Smart Bag",
+  "@appTitle": { "description": "Application name shown in titles." },
+
+  "splashLoading": "Getting things ready…",
+
+  "homeTitle": "Home",
+  "homePlaceholder": "Your smart bag will appear here.",
+
+  "settingsTitle": "Settings",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System default",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageArabic": "العربية",
+
+  "retry": "Retry",
+  "goHome": "Go to home",
+  "pageNotFound": "Page not found",
+
+  "errorNetwork": "No internet connection. Check your network and try again.",
+  "errorTimeout": "The request took too long. Please try again.",
+  "errorPermissionDenied": "You don't have permission to do this.",
+  "errorNotFound": "The requested data was not found.",
+  "errorServer": "Something went wrong on our side. Please try again later.",
+  "errorUnknown": "Something went wrong. Please try again."
+}

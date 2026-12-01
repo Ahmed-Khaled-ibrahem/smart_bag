@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "977288422601",
+    "firebase_url": "https://general-database-36dbf-default-rtdb.firebaseio.com",
+    "project_id": "general-database-36dbf",
+    "storage_bucket": "general-database-36dbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977288422601:android:e47353d175419a21b59918",
+        "android_client_info": {
+          "package_name": "com.classroomhealthmonitoring.classroom_health_monitoring"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "977288422601-qllfuk7bm9qp8dfq3di63ph17fkjdc5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe9ytjKstLsTHDl6sIbWPyCOQd6avGiUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "977288422601-oegtao50lbc241uqugd6fu6skf8ai20p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977288422601:android:bc7ca6aeae324c85b59918",
+        "android_client_info": {
+          "package_name": "com.example.smart_bag"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "977288422601-qllfuk7bm9qp8dfq3di63ph17fkjdc5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe9ytjKstLsTHDl6sIbWPyCOQd6avGiUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "977288422601-oegtao50lbc241uqugd6fu6skf8ai20p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977288422601:android:61290c43832be8cbb59918",
+        "android_client_info": {
+          "package_name": "com.nabd.app.nabd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "977288422601-qllfuk7bm9qp8dfq3di63ph17fkjdc5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe9ytjKstLsTHDl6sIbWPyCOQd6avGiUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "977288422601-oegtao50lbc241uqugd6fu6skf8ai20p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,30 @@
+{
+  "@@locale": "ar",
+  "appTitle": "الحقيبة الذكية",
+
+  "splashLoading": "جارٍ التحضير…",
+
+  "homeTitle": "الرئيسية",
+  "homePlaceholder": "ستظهر حقيبتك الذكية هنا.",
+
+  "settingsTitle": "الإعدادات",
+  "settingsTheme": "المظهر",
+  "settingsThemeSystem": "حسب النظام",
+  "settingsThemeLight": "فاتح",
+  "settingsThemeDark": "داكن",
+  "settingsLanguage": "اللغة",
+  "settingsLanguageSystem": "لغة النظام",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageArabic": "العربية",
+
+  "retry": "إعادة المحاولة",
+  "goHome": "الذهاب للرئيسية",
+  "pageNotFound": "الصفحة غير موجودة",
+
+  "errorNetwork": "لا يوجد اتصال بالإنترنت. تحقق من الشبكة وحاول مرة أخرى.",
+  "errorTimeout": "استغرق الطلب وقتًا طويلًا. حاول مرة أخرى.",
+  "errorPermissionDenied": "ليس لديك صلاحية للقيام بهذا الإجراء.",
+  "errorNotFound": "لم يتم العثور على البيانات المطلوبة.",
+  "errorServer": "حدث خطأ من جهتنا. حاول مرة أخرى لاحقًا.",
+  "errorUnknown": "حدث خطأ ما. حاول مرة أخرى."
+}
